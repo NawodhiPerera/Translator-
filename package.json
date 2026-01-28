@@ -1,0 +1,11 @@
+{
+  "name": "itpm-assignment-1-playwright",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test --ui"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.41.0"
+  }
+}
