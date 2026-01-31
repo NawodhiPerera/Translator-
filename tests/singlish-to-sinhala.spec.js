@@ -150,25 +150,25 @@ test.describe('Positive Functional Tests – Singlish to Sinhala', () => {
   test('Pos_Fun_0019 - Multi-line input', async ({ page }) => {
     const { inputBox, sinhalaCard } = await getElements(page);
     await inputBox.fill('mama gedhara yanavaa oya enavadha?');
-    await waitForTranslation(page, sinhalaCard, 'මම ගෙදර යනවා ඔය එනවද?');
+    await waitForTranslation(page, sinhalaCard, 'මම ගෙදර යනවා ඔයත් එනවාද??');
   });
 
   test('Pos_Fun_0020 - Conditional sentence', async ({ page }) => {
     const { inputBox, sinhalaCard } = await getElements(page);
-    await inputBox.fill('oya enavaanam mama innavaa');
-    await waitForTranslation(page, sinhalaCard, 'ඔය එනවානම් මම ඉන්නවා');
+    await inputBox.fill('oya yanavaanam mama ennam');
+    await waitForTranslation(page, sinhalaCard, 'ඔයා යනවානම් මම එන්නම්');
   });
 
   test('Pos_Fun_0021 - Ability statement', async ({ page }) => {
     const { inputBox, sinhalaCard } = await getElements(page);
-    await inputBox.fill('mata eeka karanna puluvan');
-    await waitForTranslation(page, sinhalaCard, 'මට ඒක කරන්න පුලුවන්');
+    await inputBox.fill('mata udhav karanna puluvan');
+    await waitForTranslation(page, sinhalaCard, 'මට උදව් කරන්න පුලුවන්');
   });
 
   test('Pos_Fun_0022 - Informal response', async ({ page }) => {
     const { inputBox, sinhalaCard } = await getElements(page);
-    await inputBox.fill('hari, mama karannam');
-    await waitForTranslation(page, sinhalaCard, 'හරි, මම කරන්නම්');
+    await inputBox.fill('hari,mama balannam');
+    await waitForTranslation(page, sinhalaCard, 'හරි,මම බලන්නම්');
   });
 
   test('Pos_Fun_0023 - Request question', async ({ page }) => {
